@@ -1,0 +1,6 @@
+{
+  "name": "Mushaf Al-Madinah",
+  "description": "Authentic 604-page Medina Mushaf reader for Warsh (Azraq & Asbahani), Qaloon, and Hafs with synced audio recitations, adjustable zoom, and Free4Talk screen-share tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
